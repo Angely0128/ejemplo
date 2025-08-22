@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Tareas - Plataforma Niños</title>
+    <link rel="stylesheet" href="stylespanel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+</head>
+<body>
+    <nav>
+        <div class="nav-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="#1E90FF"/><text x="16" y="22" text-anchor="middle" font-size="15" fill="#fff" font-family="Rubik, Arial" font-weight="bold">D</text></svg>
+            CodiPlayCo
+        </div>
+        <a href="paneldocente.html"><span class="nav-icon"><i class="fa-solid fa-house"></i></span>Inicio</a>
+        <a href="MisCursos.html"><span class="nav-icon"><i class="fa-solid fa-book"></i></span>Mis Cursos</a>
+        <a href="Tareas.html"><span class="nav-icon"><i class="fa-solid fa-clipboard-list"></i></span>Tareas</a>
+        <a href="Foros.html"><span class="nav-icon"><i class="fa-solid fa-comments"></i></span>Foros</a>
+        <a href="Mensajes.html"><span class="nav-icon"><i class="fa-solid fa-envelope"></i></span>Mensajes</a>
+        <a href="Asistencia.html"><span class="nav-icon"><i class="fa-solid fa-calendar-check"></i></span>Asistencia</a>
+    </nav>
+    <div class="main-layout">
+        <header>
+            <h1><span class="panel-icon"><i class="fa-solid fa-clipboard-list"></i></span>Tareas</h1>
+        </header>
+        <div class="container">
+            <div class="panel">
+                <h2><span class="panel-icon"><i class="fa-solid fa-folder-open"></i></span> Asignar Tarea / Actividad</h2>
+                <label>Título:</label>
+                <input type="text" placeholder="Ej: Crea un videojuego en Scratch">
+                <label>Curso:</label>
+                <select>
+                    <option>Trilogia Básico</option>
+                    <option>Trilogia Avanzado</option>
+                    <option>Python</option>
+                    <option>Scratch</option>
+                    <option>Roblox Studio</option>
+                    <option>Unity</option>
+                </select>
+                <label>Descripción:</label>
+                <textarea rows="3" placeholder="Instrucciones para la actividad..."></textarea>
+                <label>Fecha límite:</label>
+                <input type="date">
+                <button>Asignar Tarea</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 
